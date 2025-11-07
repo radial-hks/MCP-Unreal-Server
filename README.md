@@ -2,6 +2,10 @@
 
 A server implementation for interacting with Unreal Engine instances through remote Python execution.
 
+<a href="https://glama.ai/mcp/servers/@radial-hks/MCP-Unreal-Server">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@radial-hks/MCP-Unreal-Server/badge" alt="Unreal Server MCP server" />
+</a>
+
 ## Features
 
 - 🚀 **Unreal Instance Management**
